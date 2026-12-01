@@ -20,6 +20,15 @@ avec un ami pour que chacun puisse y ajouter ou modifier des activités.
 - **Compte et profil** · Se connecter par e-mail ou avec Google, modifier son
   profil et utiliser l’application en français ou en anglais.
 
+## Évolution depuis le pitch
+
+Le projet a conservé les cinq fonctions du pitch : créer un voyage,
+organiser son programme, enregistrer des lieux, suivre le budget et recevoir
+des rappels. Pendant le développement, j’ai ajouté la répartition du budget
+par catégorie, la carte des pays visités et le programme partagé. Ces ajouts
+permettent de prévoir les dépenses, de retrouver les séjours terminés et de
+préparer un itinéraire à plusieurs. Les budgets et les photos de galerie
+restent personnels. Le partage porte sur les activités du programme.
 ## Captures d’écran
 
 | Accueil | Programme |
