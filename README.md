@@ -20,6 +20,16 @@ avec un ami pour que chacun puisse y ajouter ou modifier des activités.
 - **Compte et profil** · Se connecter par e-mail ou avec Google, modifier son
   profil et utiliser l’application en français ou en anglais.
 
+## Captures d’écran
+
+| Accueil | Programme |
+| --- | --- |
+| ![Accueil de TripPocket](store/screenshots/01-accueil.png) | ![Frise du programme](store/screenshots/02-programme.png) |
+
+| Budget | Carte des pays visités |
+| --- | --- |
+| ![Budget et dépenses par catégorie](store/screenshots/03-budget.png) | ![Carte et dates des séjours terminés](store/screenshots/04-carte.png) |
+
 ## Architecture
 
 | Composant | Rôle |
