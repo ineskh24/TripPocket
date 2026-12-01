@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tp_settings">Settings</string>
+    <string name="tp_back">Back</string>
+    <string name="tp_profile">My profile</string>
+    <string name="tp_language">Language</string>
+    <string name="tp_sign_out">Sign out</string>
+    <string name="tp_new_trip">+ New trip</string>
+    <string name="tp_ongoing_trip">Current trip</string>
+    <string name="tp_ongoing_trips">Current trips</string>
+    <string name="tp_my_trips">My trips</string>
+    <string name="tp_no_trips">Add your first trip to start planning.</string>
+</resources>
